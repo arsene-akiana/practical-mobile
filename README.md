@@ -1,5 +1,10 @@
 # practical-mobile
 
+
+> A hands-on learning repository containing exercises, experiments, and small projects.
+
+## Overview
+
 Mobile development exercises and projects using **Kotlin** (Android) and **Flutter** (cross-platform) — completed as part of my Software Engineering studies at **CFI-CIRAS** (Brazzaville, Congo).
 
 This repository covers native Android development and cross-platform mobile app building.
